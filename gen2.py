@@ -1,6 +1,6 @@
 import json,html,re
 items=[i for i in json.load(open('/tmp/catalog.json')) if not i.get('hold')]
-DATE="13 ديسمبر 2026"
+DATE="14 ديسمبر 2026"
 E=html.escape
 AR=re.compile(r'[\u0600-\u06FF]')
 def clean(n,ml=78):
@@ -173,6 +173,7 @@ document.getElementById('q').addEventListener('input',function(){{var v=this.val
 </body></html>'''
 open('/downloads/site/index.html','w').write(page)
 print(n,len(deals),len(page))
+
 
 
 
