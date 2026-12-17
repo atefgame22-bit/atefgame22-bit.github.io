@@ -128,7 +128,7 @@ CSS="""*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-fa
 header{background:linear-gradient(120deg,#0f172a,#1e3a8a 60%,#7c3aed);color:#fff;padding:16px;text-align:center}
 header h1{margin:0;font-size:1.8rem}header h1 span{color:#fbbf24}header p{margin:2px 0 10px;color:#cbd5e1;font-size:.9rem}
 #q{width:min(560px,92%);padding:10px 16px;border-radius:24px;border:0;font-size:1rem;font-family:inherit}
-.hero{max-width:1180px;margin:14px auto 0;padding:0 12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.hero{max-width:1180px;margin:14px auto 0;padding:0 12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:10px}
 .tile{border-radius:14px;padding:18px;color:#fff;text-decoration:none;display:flex;flex-direction:column;justify-content:center;min-height:110px}
 .tile b{font-size:1.2rem}.tile span{font-size:.85rem;opacity:.9}
 .wrap{max-width:1180px;margin:14px auto;padding:0 12px;display:grid;grid-template-columns:230px 1fr;gap:14px}
