@@ -1,6 +1,6 @@
 import json,html,re
 items=[i for i in json.load(open('/tmp/catalog.json')) if not i.get('hold')]
-DATE="16 ديسمبر 2026"
+DATE="17 ديسمبر 2026"
 E=html.escape
 AR=re.compile(r'[\u0600-\u06FF]')
 def clean(n,ml=78):
@@ -41,6 +41,9 @@ KW={
  'make':['مكياج','أحمر شفاه','ماسكارا','makeup','lipstick'],
  'bag':['شنطة ظهر','حقيبة ظهر','شنطة مدرسية','backpack','school backpack'],
  'hand':['شنطة يد','شنطة كتف','شنطة نسائية','handbag','shoulder bag'],
+ 'write':['أقلام','كشكول','نوتبوك','أدوات مدرسية','pens','notebook','stationery'],
+ 'organ':['تنظيم المكتب','منظم مكتب','ملفات','ستاند','desk organizer','file folder'],
+ 'calc':['آلة حاسبة','كالكوليتور','calculator'],
 }
 def kws(i):
     k=i['sub']+('/'+i['ss'] if i.get('ss') else '')
@@ -74,6 +77,11 @@ TREE=[
    ('kit','🍳 المطبخ والزجاجات',[('tools','أدوات مطبخ'),('bottles','زجاجات مياه')]),
    ('led','💡 إضاءة LED',None),
    ('app','🔌 أجهزة منزلية',None),
+ ]),
+ ('office','📚 مكتب ومدرسة','#0891b2','أدوات مكتبية ومدرسية من جوميا',[
+   ('write','✏️ كتابة وأقلام',None),
+   ('organ','🗂️ تنظيم المكتب',None),
+   ('calc','🧮 آلات حاسبة',None),
  ]),
  ('care','💄 العناية والجمال','#db2777','عطور ومكياج وعناية بالشعر والبشرة',[
    ('hair','💇 العناية بالشعر',[('hd','سيشوار شعر'),('hs','مكواة ومصفف شعر'),('tr','ترايمر وماكينات قص'),('cr','بلسم وعناية بالشعر')]),
@@ -173,6 +181,7 @@ document.getElementById('q').addEventListener('input',function(){{var v=this.val
 </body></html>'''
 open('/downloads/site/index.html','w').write(page)
 print(n,len(deals),len(page))
+
 
 
 
