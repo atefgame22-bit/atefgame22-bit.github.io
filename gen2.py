@@ -155,7 +155,7 @@ details.sub{margin:10px;box-shadow:none;border:1px solid #e5e7eb}details.sub2{ma
 .btn{background:#f59e0b;color:#111;text-decoration:none;padding:8px;border-radius:6px;font-weight:bold;font-size:.88rem}
 .tips{background:#fff;border-radius:12px;padding:14px;margin-top:14px}
 footer{background:#0f172a;color:#cbd5e1;text-align:center;font-size:.85rem;padding:22px 16px;margin-top:24px}footer strong{color:#fbbf24}
-@media(max-width:800px){.wrap{grid-template-columns:1fr}aside{position:static}.grid{grid-template-columns:repeat(2,1fr);gap:8px;padding:6px}.card img{height:120px}}"""
+@media(max-width:800px){.wrap{grid-template-columns:minmax(0,1fr)}.deals .grid{min-width:0}aside{position:static}.grid{grid-template-columns:repeat(2,1fr);gap:8px;padding:6px}.card img{height:120px}}"""
 page=f'''<!doctype html>
 <html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>زاوية جادجت | عروض وأسعار موبايل وإلكترونيات ومنزل وعناية من جوميا مصر</title>
