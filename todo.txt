@@ -1,1 +1,1 @@
-# Dec 20 batch: scrape fresh candidates (care + bags + office); retry 9 items that had no link today (cap)
+# Dec 21 batch: scrape fresh candidates (care + bags + office); 2 items from Dec 20 still need links (cap)
