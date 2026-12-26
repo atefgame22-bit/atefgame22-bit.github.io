@@ -1,1 +1,1 @@
-# Dec 26 batch: scrape fresh candidates (care + bags + office)
+# Dec 27 batch: scrape fresh candidates (care + bags + office)
